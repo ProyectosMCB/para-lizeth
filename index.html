@@ -3,66 +3,51 @@
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Feliz Quinto Mes Lizeth</title>
+ <title>Feliz octavo mes, Lizeth</title>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@400;600;800&family=Young+Serif&display=swap" rel="stylesheet">
  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-
-
-<nav>
- <a href="index.html">Inicio</a>
+<nav aria-label="Secciones">
+ <a href="index.html" aria-current="page">Inicio</a>
  <a href="carta.html">Carta</a>
- <a href="recuerdos.html">Recuerdos</a>
- <a href="video.html">Video</a>
+ <a href="recuerdos.html">Álbum</a>
+ <a href="video.html">Juegos</a>
  <a href="final.html">Final</a>
 </nav>
-
-
-<section class="hero">
- <h1>Feliz Quinto Mes, Lizeth <span class="emoji"></span></h1>
- <h2>30 de septiembre - Nuestro quinto mes juntos</h2>
- <section class="card"> <p>Hoy celebramos cinco meses desde aquella tarde en el cine. Y aunque hubo días nublados, aun así mi corazón está lleno de felicidad y de un amor inmenso por ti.</p>
-
- <br>
- 
- <p>Durante estos cinco meses vivimos momentos muy bonitos, llenos de cariño, detalles y recuerdos que siempre llevaremos guardados en el corazón. Esta página web es uno de ellos. Quise mejorarla para que, cada vez que la abras, puedas recordar lo muchísimo que te amo y lo importante que eres para mí.</p>
- 
- <br>
- 
- <p>Espero que disfrutes cada parte de esta pequeña sorpresa. La hice con todo mi cariño, pensando únicamente en verte sonreír.</p>
- 
- <br>
- 
- <p>Gracias por hacer mis días mucho más felices. Llegaste a mi vida cuando menos lo esperaba y te convertiste en alguien que jamás imaginé encontrar. Gracias por existir, por elegirme y por regalarme estos cinco meses tan bonitos.</p>
- 
- <br>
- 
- <p>Te amo muchísimo, amor mío. <span style="color:#e0112b">♥</span><span style="color:#e0112b">♥</span><span style="color:#e0112b">♥</span></p>
- <a href="carta.html" class="btn">Leer carta </a></section>
-
-
-<section class="card final contador-card">
- <h2>Desde que empezó lo nuestro <span class="emoji">⏳</span></h2>
- <p>Han pasado aproximadamente:</p>
- <div class="contador-box">
- <span class="corazon-lateral rojo">♥</span>
- <div class="contador-medallon">
- <div class="anillo-giro"></div>
- <div class="anillo-centro">
- <h1 id="diasJuntos">...</h1>
- <span>días</span>
+<header class="playa">
+ <div class="estrellas" aria-hidden="true"></div>
+ <div class="sol" aria-hidden="true"></div>
+ <div class="playa-texto">
+  <h1>Feliz octavo mes, mi Lizeth</h1>
+  <p>30 de diciembre. Ocho meses eligiéndonos.</p>
+  <a href="carta.html" class="btn">Abrir tu carta</a>
  </div>
+ <div class="mar" aria-hidden="true">
+  <svg class="casita" viewBox="0 0 120 120"><path fill="#3a1a55" d="M-10 120Q10 80 45 85h45q25 5 40 35z"/><path d="M10 45 60 8l50 37h-10v40H20V45z" fill="#2b1147"/><rect x="34" y="52" width="16" height="16" rx="2" fill="#ffc15e"/><rect x="70" y="52" width="16" height="33" rx="2" fill="#ffc15e"/></svg>
+  <div class="ola o1"></div><div class="ola o2"></div><div class="ola o3"></div>
  </div>
- <span class="corazon-lateral morado">♥</span>
- </div>
- <p>días desde nuestro inicio especial.</p>
+</header>
+
+<main>
+<section class="card">
+ <h2>Mi amor, hoy se cumplen ocho</h2>
+ <p>Ocho meses desde aquella tarde en el cine, y todavía se me escapa una sonrisa cuando me llega un mensaje tuyo.</p>
+ <p>No te preparé esta sorpresa porque sea una fecha más. La preparé porque quiero que tengas un lugar al cual entrar cuando me extrañes, cuando el día pese o cuando simplemente quieras sentirte muy, muy querida.</p>
+ <p>Pasa las hojas del álbum, lee tu carta, juega un ratito. En cada rincón hay un pedacito de lo que siento por ti.</p>
+ <p>Te amo, mi niña bonita <span class="rojo">♥</span></p>
+ <a href="recuerdos.html" class="btn">Ver nuestro álbum</a>
 </section>
 
-
-<footer>
- Hecho con mucho amor por Misael para Lizeth 
-</footer>
-
+<section class="card contador-card">
+ <h2>Desde que empezó lo nuestro</h2>
+ <div class="contador-medallon"><div class="anillo-giro"></div><div class="anillo-centro"><strong id="diasJuntos">...</strong><span>días amándote</span></div></div>
+ <p id="proximoMes" class="proximo"></p>
+</section>
+</main>
+<footer>Hecho con todo mi amor por Misael para Lizeth <span class="rojo">♥</span></footer>
 <script src="js/script.js"></script>
 </body>
 </html>

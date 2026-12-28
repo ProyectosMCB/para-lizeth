@@ -3,49 +3,43 @@
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Carta para Lizeth</title>
+ <title>Una carta para Lizeth</title>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@400;600;800&family=Young+Serif&display=swap" rel="stylesheet">
  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-
-<nav>
+<nav aria-label="Secciones">
  <a href="index.html">Inicio</a>
- <a href="carta.html">Carta</a>
- <a href="recuerdos.html">Recuerdos</a>
- <a href="video.html">Video</a>
+ <a href="carta.html" aria-current="page">Carta</a>
+ <a href="recuerdos.html">Álbum</a>
+ <a href="video.html">Juegos</a>
  <a href="final.html">Final</a>
 </nav>
-
-<section class="card">
-    <h1>UNA CARTA PARA TI <span class="emoji"></span></h1>
-    <p>Mi amor, mi bb, mi niña: <span style="color:#e0112b">♥</span></p>
-    <br>
-    <p>Hoy, 30 de septiembre, cumplimos cinco meses, y lo primero que quiero decirte es que te amo muchísimo <span style="color:#e0112b">♥</span>. Cada día a tu lado me sigue pareciendo increíble, y todavía, cuando te veo llegar, me quedo mirándote un segundo de más, como si necesitara comprobar que eres real.</p>
-    <br>
-    <p>Me acuerdo de la primera vez que te vi entrar con ese vestido beige y negro. Me acuerdo del grupo que armó el profesor sin saber que jugaba a ser Cupido, de la foto torpe que te saqué para que te dejaran entrar, de nuestra risa nerviosa y de mi "chulacas", que no me dejaste pasar ni un segundo. Ahí nació nuestro idioma: tu fotico, tu loqueo, tus apodos y los míos <span style="color:#e0112b">♥</span></p>
-    <br>
-    <p>Me acuerdo de esa noche del 18 de abril en el Real Plaza, cuando me hablaste tan claro y tan segura de lo que querías. Fue tu honestidad la que terminó de enamorarme. Y doce días después, en la oscuridad del cine, me dijiste "te amo" casi sin voz, te sonrojaste, me dijiste "así no era", y yo te respondí lo que llevaba guardado sin saberlo: te amo hasta el infinito y más allá. Y dijiste "sí, sí quiero" <span style="color:#e0112b">♥</span></p>
-    <br>
-    <p>Me acuerdo de las rosas que te di con las manos sudando, del cheesecake de maracuyá que terminó en risas, del Snoopy que te acompaña cuando no puedo, del cuadro con nuestras manos pintadas junto al 30 y de aquella tarde en que conocí a tus abuelos y a tus tías, muerto de nervios mientras tú te reías tranquila. Me acuerdo también de lo que me escribiste en tu cumpleaños: que no importa lo caro o lo barato, solo que salga de corazón. Me hiciste llorar de alegría, amor.</p>
-    <br>
-    <p>Amo tu forma de ser tan tuya: tu mirada, tu cabello, tu sonrisa, tu enojo tierno que me desarma, tu loqueo y tus ocurrencias. Amo cuando eres detallista, cuando te pones cariñosa sin motivo, cuando me aconsejas, cuando te preocupas por mí y cuando estás ahí sin que tenga que pedírtelo. Amo nuestros abrazos, nuestros besos, nuestros videojuegos donde los dos nos enojamos y terminamos riéndonos <span style="color:#e0112b">♥</span></p>
-    <br>
-    <p>Gracias por los días lindos y también por los difíciles, porque en todos elegimos seguir. Gracias por esperarme, por cuidarme, por confiar en mí y por dejarme conocer esa versión tuya que no todos conocen. Me encanta saber que voy a recibir a mi tesoro más preciado cada vez que llegas.</p>
-    <br>
-    <p>Sueño con esa casita frente al mar en Órganos, con aventuras, con viajes, con fotos que después nos den vergüenza, y sobre todo con muchísimos días normales a tu lado. Quiero verte cumplir cada una de tus metas y estar ahí para aplaudirte, porque sé cuánto te esfuerzas <span style="color:#e0112b">♥</span></p>
-    <br>
-    <p>Si algún día el cansancio o el miedo te hacen dudar, vuelve a esta carta: aquí queda escrito que te amo, que te elijo hoy y que te seguiré eligiendo. Esta historia apenas comienza, mi vida.</p>
-    <br>
-    <p>Con todo mi corazón, tu zambuco enamorado de sus antenitas y de sus cachetitos de bombón.</p>
-    <br>
-    <p><strong>Feliz quinto mes, mi amor. Te amo hasta el infinito y más allá.</strong> <span style="color:#e0112b">♥</span><span style="color:#e0112b">♥</span><span style="color:#e0112b">♥</span></p>
-    <br>
-</section>
-
+<main>
+<div class="sobre-zona" id="sobreZona">
+ <h1>Tienes una carta, mi amor</h1>
+ <button class="sobre" id="sobre" aria-label="Abrir la carta"><span class="sobre-papel"></span><span class="sobre-cuerpo"></span><span class="sobre-tapa"></span><span class="sobre-sello">♥</span></button>
+ <p>Toca el sobre para abrirla</p>
+</div>
+<article class="card carta" id="carta" hidden>
+  <h2>Ocho meses de ti y de mí</h2>
+  <p>Mi amor, mi bb, mi Fotico: <span class="rojo">♥</span></p>
+  <p>Hoy no quiero contarte una historia que ya te sabes. Quiero contarte lo que se quedó de ella: nosotros.</p>
+  <p>Empezamos siendo dos personas en un mismo grupo, con una palabra mal dicha y muchas risas. Sin avisar, el "chulacas" se volvió confianza, la confianza se volvió cariño, y una tarde en el cine el cariño se animó a decir "te amo".</p>
+  <p>Desde ahí fuimos aprendiendo. A conversar aunque diera miedo, a esperar, a pedir perdón, a abrazarnos antes de que el orgullo dijera algo. No siempre nos salió a la primera, pero siempre volvimos a buscarnos, y eso es lo que más amo de nuestra historia.</p>
+  <p>Amo lo que somos cuando nadie mira: los loqueos, las fotos con la lengua afuera, el cheesecake compartido, las conversaciones en el piso -1 que se nos pasan volando. Amo que contigo un día cualquiera termine siendo un recuerdo.</p>
+  <p>Gracias por cuidarme a tu manera, por tus detalles, por tu paciencia y por dejarme cuidarte. Quiero que conmigo te sientas tranquila, escuchada y muy querida, hoy y en los días nublados también.</p>
+  <p>Todavía nos falta mucho: metas que cumplir, fotos que tomarnos y una casita frente al mar en Órganos. Yo quiero llegar a todo eso de tu mano, sin apuro.</p>
+  <p>Gracias por estos ocho meses, mi vida. Te elijo otra vez.</p>
+  <p>Tuyo, tu zambuco</p>
+  <p><strong>Feliz octavo mes. Te amo hasta el infinito y más allá.</strong> <span class="rojo">♥</span><span class="rojo">♥</span><span class="rojo">♥</span></p>
+</article>
 <section class="card" id="seccionMensajes">
  <h2>Nuestro muro de mensajes <span class="emoji"></span></h2>
  <p style="text-align:center; margin-bottom:20px;">
- Escribe algo bonito y quedará guardado aquí para siempre. 
+ Aquí nos podemos dejar palabras para volver a leerlas cuando nos extrañemos. 
  </p>
 
  <!-- Formulario para pedir el nombre y color -->
@@ -104,10 +98,8 @@
 <script src="js/firebase-config.js"></script>
 <script src="js/mensajes.js"></script>
 
-<footer>
- Hecho con mucho amor por Misael para Lizeth 
-</footer>
-
+</main>
+<footer>Hecho con todo mi amor por Misael para Lizeth <span class="rojo">♥</span></footer>
 <script src="js/script.js"></script>
 </body>
 </html>

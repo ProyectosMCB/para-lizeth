@@ -30,7 +30,7 @@
       function mostrar() {
         if (i >= ronda.length) {
           zona.innerHTML = "";
-          qmsg.innerHTML = "Acertaste " + pts + " de " + ronda.length + (pts === ronda.length ? ", ¡me conoces y te conozco perfecto! " : ", ¡casi! ") + H + "<br>";
+          qmsg.innerHTML = "Acertaste " + pts + " de " + ronda.length + (pts === ronda.length ? ", ¡nos sabemos de memoria, mi amor! " : ", y igual te amo completito. ") + H + "<br>";
           const r = document.createElement("button"); r.className = "btn"; r.textContent = "Jugar otra vez"; r.onclick = jugar; qmsg.appendChild(r);
           return;
         }
@@ -49,31 +49,37 @@
   
     /* ---------- DINÁMICA 2: RAZONES PARA AMARTE ---------- */
     const RAZONES = [
-      "Por tu forma de caminar, tan elegante y segura.",
-      "Por tu honestidad: dices las cosas como son, sin adornarlas.",
-      "Por tu risa, que solo tú tienes.",
-      "Por tu loqueo, que convierte cualquier momento normal en uno que recordamos.",
-      "Por tus ojos y tu mirada.",
-      "Por tu cabello.",
-      "Por tu enojo tierno que termina desarmándome.",
-      "Por tus detalles, aunque sean pequeños.",
-      "Por cuidarme y preocuparte por mí sin que te lo pida.",
-      "Por tus abrazos cuando estoy triste.",
-      "Por tus valores y por cómo piensas en tu futuro.",
-      "Por tu esfuerzo de cada día, aunque a veces estés cansada.",
-      "Por elegirme un día tras otro.",
-      "Por convertir cosas normales en cosas nuestras.",
-      "Por quedarte incluso en los días nublados.",
-      "Por tus apodos, que me hacen sonreír apenas los escucho.",
-      "Por cómo me haces sentir cuando me mimas.",
-      "Por confiar en mí.",
-      "Por dejarme conocer esa versión tuya que no todos conocen.",
-      "Porque a tu lado ya no sobrevivo los días: los vivo.",
-      "Por nuestros videojuegos, donde nos enojamos y terminamos riéndonos.",
-      "Porque entre millones de personas, ninguna es tú.",
-      "Por tu sonrisa, que hace que todo lo demás desaparezca por un momento.",
-      "Por ser tú, completa."
-    ];
+      "Porque tu \"hola\" me arregla un día entero.",
+      "Por cómo se te achinan los ojitos cuando te ríes de verdad.",
+      "Porque contigo el silencio también se siente bonito.",
+      "Por tus cachetitos, que no me canso de mirar.",
+      "Porque me haces querer ser un mejor hombre.",
+      "Por la forma en que dices las cosas, de frente y sin rodeos.",
+      "Porque te esfuerzas por tus sueños aun cuando estás cansada.",
+      "Por tus abrazos, donde se me olvida lo que me preocupaba.",
+      "Porque te acuerdas de detalles que yo creía que nadie notaba.",
+      "Por tu carita seria cuando te aguantas la risa.",
+      "Porque incluso enojada me sigues pareciendo preciosa.",
+      "Por cómo se siente tu mano dentro de la mía.",
+      "Porque me cuidas a tu manera, y tu manera me encanta.",
+      "Porque contigo puedo ser yo, sin disfraz.",
+      "Por tus ocurrencias, que nadie más podría inventar.",
+      "Porque elegiste conversar cuando era más fácil rendirse.",
+      "Por tu cabello y ese olor que se queda conmigo.",
+      "Porque me alegras hasta con un audio de pocos segundos.",
+      "Porque tu familia se te nota en lo noble que eres.",
+      "Porque imagino el futuro y en todas las versiones estás tú.",
+      "Por tus besos, que todavía me ponen nervioso.",
+      "Porque me celebras como si mis logros fueran tuyos.",
+      "Porque lo simple contigo se vuelve recuerdo.",
+      "Porque eres valiente, aunque a veces no te des cuenta.",
+      "Porque me dejas cuidarte.",
+      "Por tu voz cuando te pones cariñosa.",
+      "Porque nuestro idioma solo lo entendemos los dos.",
+      "Porque el 30 de cada mes ahora es mi fecha favorita.",
+      "Porque sí, sin condiciones y sin fecha de vencimiento.",
+      "Porque eres tú, mi Lizeth, y con eso me basta."
+];
     const btn = document.getElementById("razonBtn"), txt = document.getElementById("razonTexto"), cont = document.getElementById("razonCont");
     if (btn) {
       let bolsa = [], vistas = 0;

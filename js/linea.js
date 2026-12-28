@@ -23,12 +23,12 @@ const eventosLinea = [
           ll.appendChild(d); lp++; lm.textContent = "";
           if (lp === eventosLinea.length) {
             lo.innerHTML = "";
-            lm.textContent = "¡Lo lograste, mi amor! Esa es nuestra historia, en orden" + (fallos ? " (con " + fallos + " tropiezos)." : ", sin fallar ni una vez.");
+            lm.textContent = "¡Lo lograste, mi amor! Cada momento en su lugar, como tú en mi corazón" + (fallos ? " (con " + fallos + " tropiezos)." : ", sin fallar ni una vez.");
             const r = document.createElement("button"); r.className = "btn"; r.textContent = "Jugar otra vez";
             r.onclick = () => { lp = 0; fallos = 0; ll.innerHTML = ""; lm.textContent = ""; pintarLinea(); };
             lo.appendChild(r);
           } else pintarLinea();
-        } else { fallos++; lm.textContent = "Mmm, ese vino después. Piénsalo otra vez."; }
+        } else { fallos++; lm.textContent = "Ese vino después, mi niña. Inténtalo otra vez, sin apuro."; }
       };
       lo.appendChild(b);
     });

@@ -89,7 +89,7 @@ const nivelesJuegoOriginales = [
    function cargarNivel(index) {
     if (vidas <= 0) {
     zonaAcertijo.innerHTML = `
-    <h3 style="color:var(--rojo); margin-bottom:15px;">¡Te quedaste sin vidas, mi amor! </h3>
+    <h3 style="color:var(--rojo); margin-bottom:15px;">Se acabaron las vidas, mi amor, pero mis ganas de ti no</h3>
     <p style="margin-bottom:15px; color:var(--texto);">Puntaje final: <b>${puntaje} pts</b>. ¡Pero puedes reintentarlo!</p>
     <button class="btn" id="btnReiniciarJuego">Intentar de nuevo </button>
     `;
@@ -103,7 +103,7 @@ const nivelesJuegoOriginales = [
     if (index >= nivelesJuego.length) {
     zonaAcertijo.style.display = "block";
     zonaVideoJuego.style.display = "none";
-    zonaAcertijo.innerHTML = `<h3> ¡Felicidades mi vida! Completaste los 30 niveles con un puntaje de ${puntaje} pts. ¡Te amo con todo mi corazón !</h3>`;
+    zonaAcertijo.innerHTML = `<h3> ¡Felicidades mi vida! Completaste los 30 niveles con un puntaje de ${puntaje} pts. Cada audio y cada latido son tuyos. ¡Te amo!</h3>`;
     if (panelHud) panelHud.style.display = "none";
     return;
     }
@@ -162,7 +162,7 @@ const nivelesJuegoOriginales = [
     actualizarHudUI();
     
     if (vidas > 0) {
-    mensajeErrorJuego.textContent = "Ups, respuesta incorrecta (-10 pts). ¡Concéntrate mi amor! ";
+    mensajeErrorJuego.textContent = "Ups, respuesta incorrecta (-10 pts). Respira y prueba otra vez, mi amor.";
     } else {
     cargarNivel(nivelActual);
     }

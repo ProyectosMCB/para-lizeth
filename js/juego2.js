@@ -47,8 +47,8 @@
   }
   function fin(ok) {
     $("j2Zona").innerHTML = ok
-      ? `<h3 style="color:var(--guinda)">¡Lo lograste, mi amor! ${pts} puntos</h3><p style="margin-top:10px">Tu premio te está esperando...</p>`
-      : `<h3 style="color:var(--guinda);margin-bottom:12px">${vidas <= 0 ? "Te quedaste sin vidas" : "Te faltaron puntos (" + pts + " de " + META + ")"}</h3><button class="btn" id="j2Reintentar">Intentar de nuevo</button>`;
+      ? `<h3 style="color:var(--guinda)">¡Lo lograste, mi amor! ${pts} puntos</h3><p style="margin-top:10px">Con lo mucho que te amo, preparé tu premio...</p>`
+      : `<h3 style="color:var(--guinda);margin-bottom:12px">${vidas <= 0 ? "Se acabaron las vidas, pero mi amor no" : "Te faltaron puntos (" + pts + " de " + META + ")"}</h3><button class="btn" id="j2Reintentar">Intentar de nuevo</button>`;
     if (ok) setTimeout(desbloquear, 1800);
     else $("j2Reintentar").onclick = iniciar;
   }

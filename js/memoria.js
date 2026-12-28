@@ -51,7 +51,7 @@
           if (x.dataset.k === y.dataset.k) {
             x.className = y.className = "mem-card ok"; aciertos++; abiertas = [];
             if (aciertos === pares.length) {
-              msg.textContent = "¡Las encontraste todas, mi amor!";
+              msg.textContent = "¡Las encontraste todas! Nadie habla nuestro idioma como tú.";
               const r = document.createElement("button"); r.className = "btn"; r.textContent = "Jugar otra vez (con otras palabras)"; r.onclick = armar;
               msg.appendChild(document.createElement("br")); msg.appendChild(r);
             }

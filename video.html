@@ -3,23 +3,25 @@
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Video Especial</title>
+ <title>Juegos para Lizeth</title>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@400;600;800&family=Young+Serif&display=swap" rel="stylesheet">
  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-
-<nav>
+<nav aria-label="Secciones">
  <a href="index.html">Inicio</a>
  <a href="carta.html">Carta</a>
- <a href="recuerdos.html">Recuerdos</a>
- <a href="video.html">Video</a>
+ <a href="recuerdos.html">Álbum</a>
+ <a href="video.html" aria-current="page">Juegos</a>
  <a href="final.html">Final</a>
 </nav>
-
+<main>
 <section class="card">
- <h1>UN VIDEO ESPECIAL <span class="emoji"></span></h1>
+ <h1>Un video solo para ti <span class="emoji"></span></h1>
  <p style="text-align:center; margin-bottom:25px;">
- Un video creado con mucho amor .
+ Dale play, mi amor, y acuérdate de que alguien te piensa bonito.
  </p>
 
  <div class="video-box">
@@ -34,9 +36,9 @@
 
 <!-- NUEVA SECCIÓN: JUEGO INTERACTIVO DE ACERTIJOS Y VIDEOS -->
 <section class="card" id="seccionJuego">
- <h1>JUEGO DE RECUERDOS <span class="emoji"></span></h1>
+ <h1>Audios escondidos <span class="emoji"></span></h1>
  <p style="text-align:center; margin-bottom:20px;">
- Resuelve cada acertijo para desbloquear audios..
+ Cada respuesta correcta abre un audio guardado para ti.
  </p>
 
  <!-- Pantalla de Inicio del Juego -->
@@ -71,7 +73,7 @@
 </section>
 
 <section class="card" id="seccionLinea">
-    <h1>ORDENA NUESTRA HISTORIA</h1>
+    <h1>Ordena nuestra historia</h1>
     <p style="text-align:center; margin-bottom:20px;">Toca los momentos en el orden en que ocurrieron, del primero al último.</p>
     <div id="lineaLista" class="linea-lista"></div>
     <p id="lineaMsg" class="linea-msg"></p>
@@ -79,12 +81,12 @@
 </section>
 
 <section class="card">
-    <h1>NUESTRO QUINTO MES</h1>
+    <h1>Un recuerdo para volver a ver</h1>
     <div class="video-box" style="margin-bottom:25px;"><video controls><source src="videos/video6.mp4" type="video/mp4"></video></div>
 </section>
 
 <section class="card" id="seccionJuego2">
-    <h1>RESUELVE LOS ACERTIJOS</h1>
+    <h1>¿Cuánto recuerdas de nosotros?</h1>
     <p style="text-align:center; margin-bottom:20px;">
         Juego para seguir recordando. Completa los 20 niveles con al menos 300 puntos y desbloquea una sorpresa.
     </p>
@@ -101,7 +103,7 @@
 </section>
 
 <section class="card" id="seccionMemoria">
-    <h1>NUESTRO IDIOMA</h1>
+    <h1>Nuestro idioma</h1>
     <p style="text-align:center; margin-bottom:20px;">Une cada palabra nuestra con su historia.</p>
     <div id="memGrid" class="mem-grid"></div>
     <p id="memMsg" class="linea-msg"></p>
@@ -109,20 +111,34 @@
 
 
 <section class="card" id="seccionQuien">
-    <h1>¿QUIÉN LO DIJO?</h1>
+    <h1>¿Quién lo dijo?</h1>
     <p style="text-align:center; margin-bottom:20px;">Toca quién dijo cada frase. Son distintas cada vez.</p>
     <div id="quienZona" style="text-align:center;"></div>
     <p id="quienMsg" class="linea-msg"></p>
 </section>
 
 <section class="card" id="seccionRazones">
-    <h1>RAZONES PARA AMARTE</h1>
-    <p style="text-align:center; margin-bottom:20px;">Toca el corazón y descubre una razón. Hay muchas más que las que caben aquí.</p>
+    <h1>Razones para amarte</h1>
+    <p style="text-align:center; margin-bottom:20px;">Cada toque es algo que amo de ti. Ábrelos todos.</p>
     <div style="text-align:center;">
         <button class="btn" id="razonBtn"><span style="color:#e0112b">♥</span> Abrir un corazón</button>
         <p id="razonTexto" class="linea-msg" style="font-size:1.1rem; margin-top:20px; min-height:60px;"></p>
         <p id="razonCont" style="font-size:.85rem; opacity:.7;"></p>
     </div>
+</section>
+
+<section class="card" id="seccionPuzzle">
+    <h1>Arma nuestro recuerdo</h1>
+    <p style="text-align:center; margin-bottom:20px;">Toca dos piezas para cambiarlas de lugar y arma la foto.</p>
+    <style>
+      .pz{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;width:min(100%,360px);margin:0 auto}
+      .pz button{border:0;padding:0;cursor:pointer;background-size:300% 300%;background-color:#fde6f0}
+      .pz button.sel{outline:4px solid #ffc15e;outline-offset:-4px}
+      .pz.lista{gap:0}
+    </style>
+    <div id="pzTablero" class="pz"></div>
+    <p id="pzMsg" class="linea-msg" aria-live="polite"></p>
+    <div style="text-align:center"><button class="btn" id="pzOtra">Otra foto</button></div>
 </section>
 
 <!-- VISOR GLOBAL -->
@@ -131,16 +147,14 @@
  <div id="contenidoVisor" style="display:flex; justify-content:center; align-items:center; width:100%; height:100%;"></div>
 </div>
 
-<footer>
- Hecho con mucho amor por Misael para Lizeth 
-</footer>
-
+</main>
+<footer>Hecho con todo mi amor por Misael para Lizeth <span class="rojo">♥</span></footer>
 <script src="js/script.js"></script>
-
 <script src="js/juego.js"></script>
 <script src="js/linea.js"></script>
 <script src="js/juego2.js"></script>
 <script src="js/memoria.js"></script>
 <script src="js/dinamicas.js"></script>
+<script src="js/puzzle.js"></script>
 </body>
 </html>

@@ -3,73 +3,43 @@
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Nuestros Recuerdos</title>
+ <title>Nuestro álbum</title>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@400;600;800&family=Young+Serif&display=swap" rel="stylesheet">
  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-
-<nav>
+<nav aria-label="Secciones">
  <a href="index.html">Inicio</a>
  <a href="carta.html">Carta</a>
- <a href="recuerdos.html">Recuerdos</a>
- <a href="video.html">Video</a>
+ <a href="recuerdos.html" aria-current="page">Álbum</a>
+ <a href="video.html">Juegos</a>
  <a href="final.html">Final</a>
 </nav>
-
-<section class="card">
-
- <h1>NUESTROS RECUERDOS <span class="emoji"></span></h1>
-
- <div class="galeria-collage">
-
-<video src="videos/video1.mp4" controls class="horizontal"></video>
- <video src="videos/video2.mp4" controls class="grande"></video>
- 
-
-
- <video src="videos/video3.mp4" controls class="grande"></video>
- <video src="videos/video4.mp4" controls class="grande"></video>
- <video src="videos/video5.mp4" controls class="grande"></video>
- <video src="videos/video7.mp4" controls class="grande"></video>
- <video src="videos/video8.mp4" controls class="grande"></video>
- <video src="videos/video9.mp4" controls class="grande"></video>
-
-
+<main class="album-pagina">
+ <h1 class="titulo-pagina">Nuestro álbum</h1>
+ <p class="subtitulo">Pasa las hojas con las flechas, deslizando el dedo o tocando el borde de la página.</p>
+ <div class="libro-zona">
+  <div class="libro" id="libro" aria-live="polite"></div>
  </div>
-
-</section>
-
-<!-- VISOR -->
-<div id="visor" class="visor">
-
- <span id="cerrar">&times;</span>
-
- <div id="contenidoVisor"></div>
-
-</div>
-
-<footer>
- Hecho con mucho amor por Misael para Lizeth 
-</footer>
-
-
-<script>
-/* Galería automática: solo sube fotos a img/ con nombre fotoN (foto31, foto32...) en .jpg, .jpeg, .png o .webp */
-(function(){
-  const box=document.querySelector(".galeria-collage"), primerVideo=box.querySelector("video");
-  const grande=[1, 3, 9, 10, 19, 21, 22, 27], horiz=[5, 12, 17, 18, 20, 23, 24, 25, 26, 28, 29, 30], exts=["jpg","jpeg","png","webp"], MAX=200;
-  for(let n=1;n<=MAX;n++){
-    const img=document.createElement("img"); let e=0; img.loading="lazy";
-    if(grande.includes(n)) img.className="grande"; else if(horiz.includes(n)) img.className="horizontal";
-    img.onload=()=>{ if(n>30 && !img.className){ if(img.naturalWidth>img.naturalHeight) img.className="horizontal"; else if(n%3===0) img.className="grande"; } };
-    img.onerror=()=>{ e++; if(e<exts.length) img.src="img/foto"+n+"."+exts[e]; else img.remove(); };
-    img.src="img/foto"+n+"."+exts[0];
-    box.insertBefore(img,primerVideo);
-  }
-})();
-</script>
-
+ <div class="album-controles">
+  <button class="btn" id="hojaAntes">Anterior</button>
+  <span id="hojaNum"></span>
+  <button class="btn" id="hojaDespues">Siguiente</button>
+ </div>
+ <div class="tira" id="tira" aria-label="Ir a una foto"></div>
+ <style>
+  .tira{display:flex;gap:8px;overflow-x:auto;max-width:min(100%,940px);margin:10px auto 0;padding:8px}
+  .tira button{flex:0 0 58px;height:58px;border:3px solid #fff6fb;border-radius:10px;cursor:pointer;background:#7b3fbe center/cover;color:#fff;font-size:1.2rem;opacity:.6;transition:opacity .2s}
+  .tira button:hover,.tira button.activa{opacity:1}
+  .tira button.activa{border-color:#ffc15e}
+ </style>
+</main>
+<div class="visor" id="visor"><span id="cerrar" role="button" tabindex="0" aria-label="Cerrar">&times;</span><div id="contenidoVisor"></div></div>
+<footer>Hecho con todo mi amor por Misael para Lizeth <span class="rojo">♥</span></footer>
 <script src="js/script.js"></script>
-
+<script src="js/frases.js"></script>
+<script src="js/album.js"></script>
 </body>
 </html>
